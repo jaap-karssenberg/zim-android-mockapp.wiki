@@ -22,7 +22,7 @@ To allow re-use of the same code for a server based version, try to use html and
 
 Pre-liminary investigations indicates that the "kivy" framework would allow for deployment of an app written in python and embed an android webview for the interface. But this is not a given - if other frameworks fit the description that is fine as well.
 
-See [](Deployment)
+See [Deployment](Deployment)
 
 
 Milestones
@@ -48,14 +48,14 @@ Milestones
 
 1. UI-1: Attractive HTML mockup  of interface
 	a. Attractive HTML interface for mobile usage
-	b. Write down navigation model of the application -- [](Navigation)
+	b. Write down navigation model of the application -- [Navigation](Navigation)
 	c. Test usability using the mock application in server mode
 2. UI-2: Server version running static HTML interface
 	a. Integrate interface into server version of zim
 	b. Test usability with zim server mode
 	c. Ensure zim server mode runs without gtk / gobject dependencies
 3. UI-3: Notebook editable through html interface
-	a. HTML/javascript editor for editing page source -- [](Editor)
+	a. HTML/javascript editor for editing page source -- [Editor](Editor)
 	b. Suppport for PUT request in zim server
 	c. HTML for moving / renaming / new page + server commands
 	d. Test usability with zim server mode
