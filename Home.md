@@ -22,16 +22,13 @@ To allow re-use of the same code for a server based version, try to use html and
 
 Pre-liminary investigations indicates that the "kivy" framework would allow for deployment of an app written in python and embed an android webview for the interface. But this is not a given - if other frameworks fit the description that is fine as well.
 
-See [Deployment](Deployment)
-
 
 Milestones
 ----------
 
-
 ### Milestones for packaging
 
-1. PACK-1: Demo mock app packaged as an android application
+1. PACK-1: Demo mock app packaged as an android application -- [Deployment](Deployment)
 	1. Incude python code of the mock-app
 	2. show a webview to show the html output
 	3. Demo: clicking link in view → python code call → read file from disk
