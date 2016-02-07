@@ -1,6 +1,5 @@
 
 
-## Candidates for inline editor
-
-https://jbt.github.io/markdown-editor/
+Candidates for inline editor:
+* https://jbt.github.io/markdown-editor/
 
