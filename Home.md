@@ -20,7 +20,9 @@ To avoid developing multiple implementations of common zim functions goal is to 
 
 To allow re-use of the same code for a server based version, try to use html and javascript for the user interface where practical.
 
-Pre-liminary investigations indicates that the "[kivy](kivy.org)" framework would allow for deployment of an app written in python and embed an android webview for the interface. But this is not a given - if other frameworks fit the description that is fine as well.
+You can help!
+-------------
+In order to realize this applications there is work to do for packaging the application and for creating an attractive interface. Below there is a list of milestones. If you feel like diving in some of these topics please let us know and help with realizing these milestones!
 
 
 Milestones
