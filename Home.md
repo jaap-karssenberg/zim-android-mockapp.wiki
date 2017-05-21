@@ -10,7 +10,7 @@ Goal
 
 The files should be shareable by specialized solutions like dropbox and owncloud.
 
-By comparison an app that interfaces to a server version would be much easier,but would also be less valuable because it causes the problem that you need to deploy a private or public server. However a mobile web version of zim is an intermediate step in the development plan.
+By comparison an app that interfaces to a server version would be much easier, but would also be less valuable because it causes the problem that you need to deploy a private or public server. However a mobile web version of zim is an intermediate step in the development plan.
 
 
 Implementation
