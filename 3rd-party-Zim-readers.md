@@ -3,3 +3,4 @@ Other projects attempted to provide Zim files support on Android. Continuing the
 - https://github.com/kcg/Zim4A
 - https://github.com/hansihe/ZimDroid
 - https://github.com/prahal/ZimDroid
+- [WikiMind note lite](https://play.google.com/store/apps/details?id=com.sweetrain.wikimind)
